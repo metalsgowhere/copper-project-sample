@@ -1,0 +1,18 @@
+{
+  "title": "MetalsGoWhere copper project sample",
+  "description": "Seven copper projects and seven annual production records for 2025, with six source references, reporting periods, product and ownership bases, disclosure dates and source links. Checked on 1 December 2026 against English and Chinese public project pages.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "MetalsGoWhere"
+    }
+  ],
+  "keywords": [
+    "copper",
+    "annual production",
+    "company disclosures",
+    "project data"
+  ],
+  "version": "2026-12-01",
+  "license": "cc-by-4.0"
+}

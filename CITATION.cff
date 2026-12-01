@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and keep each issuer's source, period, product and ownership basis with the figure."
+type: dataset
+title: "MetalsGoWhere copper project sample"
+abstract: "Seven copper projects and seven annual production records for 2025, with six source references, reporting periods, product and ownership bases, disclosure dates and source links. Checked on 1 December 2026 against English and Chinese public project pages."
+authors:
+  - name: "MetalsGoWhere"
+keywords:
+  - copper
+  - annual production
+  - company disclosures
+  - project data
+version: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/metalsgowhere/copper-project-sample"
+url: "https://metalsgowhere.com/atlas/en/samples/copper/"
+date-released: "2026-12-01"
